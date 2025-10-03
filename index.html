@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog-culinario</title>
+    <link rel="stylesheet" href="es.css">
+    <script>
+        // Aplica el modo oscuro inmediatamente al cargar la página si está guardado
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="contacto.html">Contacto y Creadores</a>
+            <a href="suscripcion.html">Suscribirse</a>
+            <a href="configuraciones.html">Configuraciones</a>
+        </nav>
+    </header>
+    <main>
+        <section class="sec">
+            <img src="t.jpg" alt="Tacos al Pastor" class="recipe-image">
+            <h3>Tacos al Pastor</h3>
+            <ul>
+                <li class="lis"><a href="tp.html">Ver Receta</a></li>
+            </ul>
+        </section>
+        <section class="sec">
+            <img src="e.jpg" alt="Enchiladas" class="recipe-image">
+            <h3>Enchiladas</h3>
+            <ul>
+                <li class="lis"><a href="en.html">Ver Receta</a></li>
+            </ul>
+        </section>
+        <section class="sec">
+            <img src="p.jpg" alt="Pollo al Curry" class="recipe-image">
+            <h3>Pollo al Curry</h3>
+            <ul>
+                <li class="lis"><a href="pc.html">Ver Receta</a></li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <H1>GRAN CHEFCITO</H1>
+        <h2>&copy;LAIN RODRIGO PEREZ MALVAEZ</h2>
+    </footer>
+</body>
+</html>
